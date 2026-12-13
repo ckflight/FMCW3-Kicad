@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "25ababa6-1178-4b22-9ad6-058222120a27")
 	(paper "A4")
 	(title_block
@@ -1321,11 +1321,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "00000000-0000-0000-0000-000059395d6a")
 		(property "Sheetname" "fpga"
 			(at 88.9 32.1814 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1335,6 +1337,8 @@
 		)
 		(property "Sheetfile" "fpga.kicad_sch"
 			(at 88.9 76.8862 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1573,11 +1577,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "00000000-0000-0000-0000-000059396b94")
 		(property "Sheetname" "tx"
 			(at 168.91 34.7214 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1587,6 +1593,8 @@
 		)
 		(property "Sheetfile" "tx.kicad_sch"
 			(at 168.91 67.9962 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1755,11 +1763,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "00000000-0000-0000-0000-000059396b97")
 		(property "Sheetname" "rx1"
 			(at 219.71 93.1414 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1769,6 +1779,8 @@
 		)
 		(property "Sheetfile" "rx.kicad_sch"
 			(at 219.71 116.2562 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1817,11 +1829,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "00000000-0000-0000-0000-0000593d90ba")
 		(property "Sheetname" "rx2"
 			(at 219.71 124.8914 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1831,6 +1845,8 @@
 		)
 		(property "Sheetfile" "rx.kicad_sch"
 			(at 219.71 148.0062 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1879,11 +1895,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "00000000-0000-0000-0000-0000593d9285")
 		(property "Sheetname" "power"
 			(at 45.72 127.4314 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -1893,6 +1911,8 @@
 		)
 		(property "Sheetfile" "power.kicad_sch"
 			(at 45.72 158.1662 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2001,11 +2021,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "00000000-0000-0000-0000-000059434bd2")
 		(property "Sheetname" "mixer"
 			(at 121.92 93.1414 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2015,6 +2037,8 @@
 		)
 		(property "Sheetfile" "mixer.kicad_sch"
 			(at 121.92 116.2562 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2133,11 +2157,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "00000000-0000-0000-0000-000059665702")
 		(property "Sheetname" "opamp_amp"
 			(at 162.56 93.1414 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2147,6 +2173,8 @@
 		)
 		(property "Sheetfile" "opamp_amp.kicad_sch"
 			(at 162.56 120.0662 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2285,11 +2313,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "ef082ebf-8892-49e8-840e-f48822009840")
 		(property "Sheetname" "clock"
 			(at 45.72 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2299,6 +2329,8 @@
 		)
 		(property "Sheetfile" "clock.kicad_sch"
 			(at 45.72 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
